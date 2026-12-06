@@ -8,6 +8,15 @@
 
 ---
 
+### AI & Data Engineering
+
+Case studies, system design and working prototypes
+across applied AI, machine learning and data engineering.
+
+[Explore my portfolio](https://ai-data-engineering.pages.dev/)
+
+---
+
 ### About Me
 
 Applied AI engineer focused on **LLM evaluation**, **reliability assessment**, and **evidence-based AI workflows**.
